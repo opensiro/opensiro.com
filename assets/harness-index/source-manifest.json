@@ -1,10 +1,10 @@
 {
   "source_repository": "opensiro/vsm-harness-index",
   "source_branch": "main",
-  "source_sha": "79a1a89ed25aeb41eb28011e69612af9d93dd9bb",
-  "source_url": "https://github.com/opensiro/vsm-harness-index/tree/79a1a89ed25aeb41eb28011e69612af9d93dd9bb",
-  "snapshot_revision": "7d7cff1dd2a60c8d",
-  "source_updated_at": "2026-12-26T15:28:01.000Z",
-  "included_assessments": 1487,
-  "all_rows_file": "all-845cb3b38b226750.js"
+  "source_sha": "0387a65503128865a57270b9a351b1dbdc847c73",
+  "source_url": "https://github.com/opensiro/vsm-harness-index/tree/0387a65503128865a57270b9a351b1dbdc847c73",
+  "snapshot_revision": "970e1d95af17f3e0",
+  "source_updated_at": "2026-12-27T14:36:08.000Z",
+  "included_assessments": 1488,
+  "all_rows_file": "all-5eb5dc5accfc5112.js"
 }
